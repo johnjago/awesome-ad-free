@@ -111,6 +111,7 @@ Alternatives to ad-supported websites, software, and publications.
 
 - [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere.
 - [bundlejs](https://bundle.js.org) - A quick and easy way to bundle, minify, and compress (gzip and brotli) your ts, js, jsx and npm projects all online, while returning the final bundle file size.
+- [Offline GIF Editor](https://offlinegifeditor.com) - Free, ad-free client-side GIF compressor, cropper, resizer, and GIF89a frame inspector running locally via WebAssembly and WebCodecs with zero server uploads.
 
 ## Resources
 
