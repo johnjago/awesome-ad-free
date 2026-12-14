@@ -111,6 +111,8 @@ Alternatives to ad-supported websites, software, and publications.
 
 - [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere.
 - [bundlejs](https://bundle.js.org) - A quick and easy way to bundle, minify, and compress (gzip and brotli) your ts, js, jsx and npm projects all online, while returning the final bundle file size.
+- [Play Color By Number](https://playcolorbynumber.com/) - Ad-free dual-engine pixel and shared-arc vector color-by-number studio, Perler bead pattern planner, and printable worksheets.
+
 
 ## Resources
 
