@@ -109,6 +109,7 @@ Alternatives to ad-supported websites, software, and publications.
 
 ### Web Apps
 
+- [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) - Ad-free, zero-login browser 8-track beat studio, synthesizer, and drum machine with 96 factory grooves and DAW MIDI export.
 - [Cloverleaf](https://cloverleaf.app) - An open source app to replace your password manager without storing your passwords anywhere.
 - [bundlejs](https://bundle.js.org) - A quick and easy way to bundle, minify, and compress (gzip and brotli) your ts, js, jsx and npm projects all online, while returning the final bundle file size.
 
