@@ -105,6 +105,7 @@ Alternatives to ad-supported websites, software, and publications.
 ### Utilities
 
 - [Etherpad](https://etherpad.wikimedia.org/) - Collaborative document editing in real-time.
+- [Maatram](https://maatram.demonstrate.website/) - Your all-in-one media app that's just 8.5 MB and built in Rust; offline, ad-free alternative to online PDF and media converters.
 - [ProtectedText](https://www.protectedtext.com/) - Online encrypted notepad with storage and no sign up.
 
 ### Web Apps
